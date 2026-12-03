@@ -201,9 +201,9 @@ guardian-agent/
 | Versión | Fecha | Qué cambió |
 |---|---|---|
 | **v5** | 3 dic 2026 | Versión publicada. Orden IEEE, tablas y figuras principales en el cuerpo, bibliografía corregida y precisiones de texto. Mismas medidas que la v4 |
-| v4 | 2 dic 2026 | Corpus ampliado de 13 a 33 servidores, réplica, módulo A con tres modelos y con alertas etiquetadas |
-| v3 | 30 nov 2026 | Primera versión completa: 130 pares del módulo B y 160 alertas limpias con un modelo |
-| v2 | 30 nov 2026 | Introducción, arquitectura y esqueleto del paper |
+| v4 | 1 dic 2026 | Corpus ampliado de 13 a 33 servidores, réplica, módulo A con tres modelos y con alertas etiquetadas |
+| v3 | 26 nov 2026 | Primera versión completa: 130 pares del módulo B y 160 alertas limpias con un modelo |
+| v2 | 19 nov 2026 | Introducción, arquitectura y esqueleto del paper |
 
 ## 12. Siguientes pasos
 
