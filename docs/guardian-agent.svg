@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="960" height="420" rx="14" fill="#0f172a"/>
+  <text x="40" y="52" fill="#f8fafc" font-size="28" font-weight="700">Guardian Agent</text>
+  <text x="40" y="78" fill="#94a3b8" font-size="15">Differential verification of tool updates and alerts for security agents in SMEs</text>
+  <g font-size="13" fill="#e2e8f0">
+    <text x="40" y="118" fill="#38bdf8" font-weight="700">MODULE B · tool updates</text>
+    <rect x="40" y="130" width="150" height="70" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="115" y="160" text-anchor="middle">Package registry</text><text x="115" y="180" text-anchor="middle" fill="#94a3b8">(tool update)</text>
+    <rect x="230" y="124" width="150" height="36" rx="8" fill="#1e293b" stroke="#334155"/><text x="305" y="147" text-anchor="middle">Sandbox · approved</text>
+    <rect x="230" y="170" width="150" height="36" rx="8" fill="#1e293b" stroke="#334155"/><text x="305" y="193" text-anchor="middle">Sandbox · candidate</text>
+    <rect x="420" y="130" width="170" height="70" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="505" y="158" text-anchor="middle">Behaviour profiles</text><text x="505" y="178" text-anchor="middle" fill="#94a3b8">NET · PROC · FILE · META</text>
+    <rect x="630" y="130" width="150" height="70" rx="8" fill="#0369a1" stroke="#38bdf8"/>
+    <text x="705" y="158" text-anchor="middle" font-weight="700">Differential check</text><text x="705" y="178" text-anchor="middle">noise · distance · novelty</text>
+    <rect x="820" y="130" width="110" height="70" rx="8" fill="#14532d" stroke="#22c55e"/><text x="875" y="160" text-anchor="middle">Tool set</text><text x="875" y="180" text-anchor="middle" fill="#bbf7d0">allow</text>
+    <text x="40" y="262" fill="#f472b6" font-weight="700">MODULE A · alerts</text>
+    <rect x="40" y="274" width="150" height="70" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="115" y="304" text-anchor="middle">Suricata</text><text x="115" y="324" text-anchor="middle" fill="#94a3b8">EVE alert</text>
+    <rect x="230" y="268" width="150" height="36" rx="8" fill="#1e293b" stroke="#334155"/><text x="305" y="291" text-anchor="middle">Triage · full alert</text>
+    <rect x="230" y="314" width="150" height="36" rx="8" fill="#1e293b" stroke="#334155"/><text x="305" y="337" text-anchor="middle">Triage · masked alert</text>
+    <rect x="420" y="274" width="170" height="70" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="505" y="302" text-anchor="middle">Closed-template</text><text x="505" y="322" text-anchor="middle" fill="#94a3b8">verdicts and canary</text>
+    <rect x="630" y="274" width="150" height="70" rx="8" fill="#9d174d" stroke="#f472b6"/>
+    <text x="705" y="302" text-anchor="middle" font-weight="700">Differential check</text><text x="705" y="322" text-anchor="middle">canary · format · severity</text>
+    <rect x="820" y="274" width="110" height="70" rx="8" fill="#14532d" stroke="#22c55e"/><text x="875" y="304" text-anchor="middle">Ticket</text><text x="875" y="324" text-anchor="middle" fill="#bbf7d0">accept</text>
+    <rect x="610" y="216" width="190" height="42" rx="8" fill="#78350f" stroke="#f59e0b"/><text x="705" y="242" text-anchor="middle" font-weight="700">Review queue (human)</text>
+  </g>
+  <g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M190 158 L226 144"/><path d="M190 172 L226 186"/><path d="M380 142 L416 158"/><path d="M380 188 L416 172"/><path d="M590 165 L626 165"/><path d="M780 165 L816 165"/>
+    <path d="M190 302 L226 288"/><path d="M190 316 L226 330"/><path d="M380 286 L416 302"/><path d="M380 332 L416 316"/><path d="M590 309 L626 309"/><path d="M780 309 L816 309"/>
+    <path d="M705 200 L705 213" stroke="#f59e0b"/><path d="M705 274 L705 261" stroke="#f59e0b"/>
+  </g>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+  <text x="40" y="392" fill="#94a3b8" font-size="13">292 real updates of 33 MCP servers · 160 clean and 318 labelled alerts · three open models on a laptop CPU</text>
+</svg>

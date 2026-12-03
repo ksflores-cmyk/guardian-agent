@@ -1,0 +1,202 @@
+{
+ "@storybook/mcp": {
+  "ok": false,
+  "msg": "latest=10.6.9 init=False tools=0 calls_ok=0 err=0 to=0 wall=0s nver=31",
+  "ver": "10.6.9"
+ },
+ "@hostinger/mcp": {
+  "ok": true,
+  "msg": "latest=6.6.0 init=True tools=3 calls_ok=2 err=4 to=0 wall=1s nver=223",
+  "ver": "6.6.0"
+ },
+ "@azure/mcp": {
+  "ok": false,
+  "msg": "latest=3.0.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=4s nver=74",
+  "ver": "3.0.0"
+ },
+ "@zereight/mcp-gitlab": {
+  "ok": false,
+  "msg": "latest=3.1.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=205",
+  "ver": "3.1.0"
+ },
+ "@bytebase/dbhub": {
+  "ok": false,
+  "msg": "latest=2.1.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=2s nver=91",
+  "ver": "2.1.0"
+ },
+ "@kubb/mcp": {
+  "ok": true,
+  "msg": "latest=5.29.2 init=True tools=8 calls_ok=1 err=13 to=0 wall=1s nver=349",
+  "ver": "5.29.2"
+ },
+ "@launchdarkly/mcp-server": {
+  "ok": false,
+  "msg": "latest=0.7.2 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=17",
+  "ver": "0.7.2"
+ },
+ "nx-mcp": {
+  "ok": true,
+  "msg": "latest=0.25.4 init=True tools=1 calls_ok=0 err=1 to=0 wall=1s nver=52",
+  "ver": "0.25.4"
+ },
+ "@perplexity-ai/mcp-server": {
+  "ok": false,
+  "msg": "latest=1.5.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=30",
+  "ver": "1.5.0"
+ },
+ "@ui5/mcp-server": {
+  "ok": true,
+  "msg": "latest=0.3.3 init=True tools=10 calls_ok=3 err=10 to=0 wall=2s nver=32",
+  "ver": "0.3.3"
+ },
+ "@softeria/ms-365-mcp-server": {
+  "ok": true,
+  "msg": "latest=0.195.0 init=True tools=203 calls_ok=6 err=394 to=0 wall=3s nver=392",
+  "ver": "0.195.0"
+ },
+ "xcodebuildmcp": {
+  "ok": true,
+  "msg": "latest=26.0.0 init=True tools=67 calls_ok=23 err=86 to=0 wall=7s nver=72",
+  "ver": "26.0.0"
+ },
+ "@aikidosec/mcp": {
+  "ok": true,
+  "msg": "latest=1.0.36 init=True tools=13 calls_ok=0 err=20 to=0 wall=1s nver=36",
+  "ver": "1.0.36"
+ },
+ "@currents/mcp": {
+  "ok": false,
+  "msg": "latest=2.8.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=41",
+  "ver": "2.8.0"
+ },
+ "@tacticlaunch/mcp-linear": {
+  "ok": false,
+  "msg": "latest=1.4.6 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=23",
+  "ver": "1.4.6"
+ },
+ "@letoribo/mcp-graphql-enhanced": {
+  "ok": true,
+  "msg": "latest=5.0.2 init=True tools=2 calls_ok=1 err=3 to=0 wall=1s nver=91",
+  "ver": "5.0.2"
+ },
+ "@hubspot/mcp-server": {
+  "ok": false,
+  "msg": "latest=0.4.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=7",
+  "ver": "0.4.0"
+ },
+ "@shopify/dev-mcp": {
+  "ok": true,
+  "msg": "latest=1.19.1 init=True tools=5 calls_ok=7 err=3 to=0 wall=2s nver=44",
+  "ver": "1.19.1"
+ },
+ "kubernetes-mcp-server": {
+  "ok": false,
+  "msg": "latest=0.1.3 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=67",
+  "ver": "0.1.3"
+ },
+ "slack-mcp-server": {
+  "ok": false,
+  "msg": "latest=1.3.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=31",
+  "ver": "1.3.0"
+ },
+ "@eslint/mcp": {
+  "ok": true,
+  "msg": "latest=0.3.17 init=True tools=1 calls_ok=0 err=1 to=0 wall=1s nver=21",
+  "ver": "0.3.17"
+ },
+ "mcp-hello-world": {
+  "ok": true,
+  "msg": "latest=1.1.2 init=True tools=3 calls_ok=3 err=0 to=0 wall=1s nver=4",
+  "ver": "1.1.2"
+ },
+ "n8n-mcp": {
+  "ok": true,
+  "msg": "latest=2.104.2 init=True tools=7 calls_ok=7 err=7 to=0 wall=2s nver=325",
+  "ver": "2.104.2"
+ },
+ "@brave/brave-search-mcp-server": {
+  "ok": false,
+  "msg": "latest=2.2.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=95",
+  "ver": "2.2.0"
+ },
+ "@drawio/mcp": {
+  "ok": true,
+  "msg": "latest=1.13.1 init=True tools=8 calls_ok=7 err=5 to=0 wall=1s nver=45",
+  "ver": "1.13.1"
+ },
+ "@serdnaley/metabase-mcp": {
+  "ok": false,
+  "msg": "latest=0.5.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=7",
+  "ver": "0.5.0"
+ },
+ "@ericthered926/duckduckgo-mcp-server": {
+  "ok": true,
+  "msg": "latest=0.6.0 init=True tools=2 calls_ok=0 err=4 to=0 wall=1s nver=3",
+  "ver": "0.6.0"
+ },
+ "@vantasdk/vanta-mcp-server": {
+  "ok": false,
+  "msg": "latest=1.2.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=3",
+  "ver": "1.2.0"
+ },
+ "@apify/actors-mcp-server": {
+  "ok": false,
+  "msg": "latest=0.23.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=3s nver=199",
+  "ver": "0.23.0"
+ },
+ "@cloudbase/cloudbase-mcp": {
+  "ok": true,
+  "msg": "latest=2.37.9 init=True tools=42 calls_ok=37 err=45 to=0 wall=2s nver=188",
+  "ver": "2.37.9"
+ },
+ "@antv/mcp-server-chart": {
+  "ok": true,
+  "msg": "latest=0.9.10 init=True tools=27 calls_ok=0 err=54 to=0 wall=2s nver=35",
+  "ver": "0.9.10"
+ },
+ "@anyproto/anytype-mcp": {
+  "ok": false,
+  "msg": "latest=2.0.3 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=26",
+  "ver": "2.0.3"
+ },
+ "@google-cloud/gcloud-mcp": {
+  "ok": true,
+  "msg": "latest=0.5.3 init=True tools=1 calls_ok=0 err=1 to=0 wall=3s nver=9",
+  "ver": "0.5.3"
+ },
+ "@google-cloud/observability-mcp": {
+  "ok": true,
+  "msg": "latest=0.2.3 init=True tools=13 calls_ok=25 err=0 to=0 wall=4s nver=7",
+  "ver": "0.2.3"
+ },
+ "@browserstack/mcp-server": {
+  "ok": false,
+  "msg": "latest=2.9.0 init=False tools=0 calls_ok=0 err=0 to=0 wall=2s nver=99",
+  "ver": "2.9.0"
+ },
+ "@coding-solo/godot-mcp": {
+  "ok": false,
+  "msg": "single stable version; latest=0.1.1 init=True tools=14 calls_ok=2 err=18 to=0 wall=1s nver=1",
+  "ver": "0.1.1"
+ },
+ "@google-cloud/storage-mcp": {
+  "ok": true,
+  "msg": "latest=0.6.0 init=True tools=15 calls_ok=2 err=0 to=6 wall=63s nver=9",
+  "ver": "0.6.0"
+ },
+ "pptx-viewer-mcp": {
+  "ok": true,
+  "msg": "latest=3.0.1 init=True tools=74 calls_ok=0 err=138 to=0 wall=2s nver=78",
+  "ver": "3.0.1"
+ },
+ "@meshy-ai/meshy-mcp-server": {
+  "ok": true,
+  "msg": "latest=0.6.13 init=True tools=28 calls_ok=2 err=54 to=0 wall=1s nver=20",
+  "ver": "0.6.13"
+ },
+ "@tableau/mcp-server": {
+  "ok": false,
+  "msg": "latest=6.0.4 init=False tools=0 calls_ok=0 err=0 to=0 wall=1s nver=59",
+  "ver": "6.0.4"
+ }
+}

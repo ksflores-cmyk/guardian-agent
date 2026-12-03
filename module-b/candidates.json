@@ -1,0 +1,342 @@
+{
+ "N": 40,
+ "candidates": [
+  {
+   "downloads": 10730221,
+   "name": "@storybook/mcp",
+   "latest": "11.0.0",
+   "desc": "MCP server that serves knowledge about your components based on your S"
+  },
+  {
+   "downloads": 1046446,
+   "name": "@hostinger/mcp",
+   "latest": "6.8.1",
+   "desc": "MCP server for Hostinger API"
+  },
+  {
+   "downloads": 815254,
+   "name": "@azure/mcp",
+   "latest": "4.0.0-beta.12",
+   "desc": "Azure MCP Server - Model Context Protocol implementation for Azure"
+  },
+  {
+   "downloads": 814965,
+   "name": "@zereight/mcp-gitlab",
+   "latest": "3.1.0",
+   "desc": "GitLab MCP server for projects, merge requests, issues, pipelines, wik"
+  },
+  {
+   "downloads": 540662,
+   "name": "@bytebase/dbhub",
+   "latest": "2.1.0",
+   "desc": "Token-efficient database MCP server for PostgreSQL, MySQL, MariaDB, SQ"
+  },
+  {
+   "downloads": 524484,
+   "name": "@kubb/mcp",
+   "latest": "5.29.3",
+   "desc": "MCP server for Kubb. Exposes code generation as a tool over the Model "
+  },
+  {
+   "downloads": 455563,
+   "name": "@launchdarkly/mcp-server",
+   "latest": "0.7.2",
+   "desc": "The local [Model Context Protocol (MCP)](https://modelcontextprotocol."
+  },
+  {
+   "downloads": 446396,
+   "name": "nx-mcp",
+   "latest": "0.25.4",
+   "desc": "A Model Context Protocol server implementation for Nx"
+  },
+  {
+   "downloads": 423550,
+   "name": "@perplexity-ai/mcp-server",
+   "latest": "1.5.0",
+   "desc": "Real-time web search, reasoning, and research through Perplexity's API"
+  },
+  {
+   "downloads": 389202,
+   "name": "@ui5/mcp-server",
+   "latest": "0.3.3",
+   "desc": "MCP server for SAPUI5/OpenUI5 development"
+  },
+  {
+   "downloads": 384257,
+   "name": "@softeria/ms-365-mcp-server",
+   "latest": "0.196.0",
+   "desc": " A Model Context Protocol (MCP) server for interacting with Microsoft "
+  },
+  {
+   "downloads": 383302,
+   "name": "xcodebuildmcp",
+   "latest": "2.7.0",
+   "desc": "XcodeBuildMCP is a Model Context Protocol server that provides tools f"
+  },
+  {
+   "downloads": 381165,
+   "name": "@aikidosec/mcp",
+   "latest": "1.0.36",
+   "desc": "Aikido MCP server"
+  },
+  {
+   "downloads": 339054,
+   "name": "@currents/mcp",
+   "latest": "2.8.0",
+   "desc": "Currents MCP server"
+  },
+  {
+   "downloads": 313576,
+   "name": "@tacticlaunch/mcp-linear",
+   "latest": "1.4.6",
+   "desc": "A Model Context Protocol (MCP) server implementation for the Linear Gr"
+  },
+  {
+   "downloads": 274328,
+   "name": "@letoribo/mcp-graphql-enhanced",
+   "latest": "5.0.2",
+   "desc": "Enhanced MCP server for GraphQL with dynamic headers and robust variab"
+  },
+  {
+   "downloads": 269374,
+   "name": "@hubspot/mcp-server",
+   "latest": "0.4.0",
+   "desc": "MCP Server for developers building HubSpot Apps"
+  },
+  {
+   "downloads": 251291,
+   "name": "@shopify/dev-mcp",
+   "latest": "1.19.2",
+   "desc": "A command line tool for setting up Shopify Dev MCP server"
+  },
+  {
+   "downloads": 249777,
+   "name": "kubernetes-mcp-server",
+   "latest": "0.1.3",
+   "desc": "Model Context Protocol (MCP) server for Kubernetes and OpenShift"
+  },
+  {
+   "downloads": 243322,
+   "name": "slack-mcp-server",
+   "latest": "1.3.0",
+   "desc": "Model Context Protocol (MCP) server for Slack Workspaces. This integra"
+  },
+  {
+   "downloads": 226369,
+   "name": "@eslint/mcp",
+   "latest": "0.3.17",
+   "desc": "MCP server for ESLint"
+  },
+  {
+   "downloads": 215901,
+   "name": "mcp-hello-world",
+   "latest": "1.1.2",
+   "desc": "A simple Hello World MCP server"
+  },
+  {
+   "downloads": 212712,
+   "name": "n8n-mcp",
+   "latest": "2.104.2",
+   "desc": "MCP server that lets AI assistants operate n8n: debug, edit, validate,"
+  },
+  {
+   "downloads": 205961,
+   "name": "@brave/brave-search-mcp-server",
+   "latest": "2.2.0",
+   "desc": "Brave Search MCP Server: web results, images, videos, rich results, AI"
+  },
+  {
+   "downloads": 190332,
+   "name": "@drawio/mcp",
+   "latest": "1.13.1",
+   "desc": "Official draw.io MCP server for LLMs - Open diagrams in draw.io editor"
+  },
+  {
+   "downloads": 183748,
+   "name": "@serdnaley/metabase-mcp",
+   "latest": "0.5.0",
+   "desc": "Headless MCP server for Metabase: API-key auth (no OAuth), stdio or HT"
+  },
+  {
+   "downloads": 175166,
+   "name": "@ericthered926/duckduckgo-mcp-server",
+   "latest": "0.6.0",
+   "desc": "A Model Context Protocol (MCP) server for DuckDuckGo web and news sear"
+  },
+  {
+   "downloads": 172452,
+   "name": "@vantasdk/vanta-mcp-server",
+   "latest": "1.2.0",
+   "desc": "Model Context Protocol server for Vanta's security compliance platform"
+  },
+  {
+   "downloads": 157293,
+   "name": "@apify/actors-mcp-server",
+   "latest": "0.23.0",
+   "desc": "Apify MCP Server"
+  },
+  {
+   "downloads": 154764,
+   "name": "@cloudbase/cloudbase-mcp",
+   "latest": "2.37.9",
+   "desc": "CloudBase MCP Server \u2014 operate Tencent CloudBase (database, auth, func"
+  },
+  {
+   "downloads": 140637,
+   "name": "@antv/mcp-server-chart",
+   "latest": "0.9.10",
+   "desc": "A Model Context Protocol server for generating charts using AntV. This"
+  },
+  {
+   "downloads": 138934,
+   "name": "@anyproto/anytype-mcp",
+   "latest": "2.0.3",
+   "desc": "Official MCP server for Anytype API"
+  },
+  {
+   "downloads": 135552,
+   "name": "@google-cloud/gcloud-mcp",
+   "latest": "0.5.3",
+   "desc": "Model Context Protocol (MCP) Server for interacting with GCP APIs"
+  },
+  {
+   "downloads": 129813,
+   "name": "@google-cloud/observability-mcp",
+   "latest": "0.2.3",
+   "desc": "MCP Server for GCP environment for interacting with various Observabil"
+  },
+  {
+   "downloads": 128899,
+   "name": "@browserstack/mcp-server",
+   "latest": "2.9.0",
+   "desc": "BrowserStack's Official MCP Server"
+  },
+  {
+   "downloads": 128221,
+   "name": "@coding-solo/godot-mcp",
+   "latest": "0.1.1",
+   "desc": "MCP server for interfacing with Godot game engine. Provides tools for "
+  },
+  {
+   "downloads": 121306,
+   "name": "@google-cloud/storage-mcp",
+   "latest": "0.6.0",
+   "desc": "Model Context Protocol (MCP) Server for interacting with GCS APIs"
+  },
+  {
+   "downloads": 119784,
+   "name": "pptx-viewer-mcp",
+   "latest": "3.0.1",
+   "desc": "pptx-viewer MCP server and tools: manipulate, convert, and collaborate"
+  },
+  {
+   "downloads": 112458,
+   "name": "@meshy-ai/meshy-mcp-server",
+   "latest": "0.6.13",
+   "desc": "MCP server for Meshy AI 3D generation platform"
+  },
+  {
+   "downloads": 109366,
+   "name": "@tableau/mcp-server",
+   "latest": "8.0.1",
+   "desc": "Helping agents see and understand data."
+  }
+ ],
+ "dropped_above_cut": [
+  {
+   "downloads": 4842872,
+   "name": "@upstash/context7-mcp",
+   "why": "already examined on 30 Nov"
+  },
+  {
+   "downloads": 4705015,
+   "name": "@wonderwhy-er/desktop-commander",
+   "why": "already examined on 30 Nov"
+  },
+  {
+   "downloads": 3515736,
+   "name": "agent-device",
+   "why": "library/client/proxy/tooling by description"
+  },
+  {
+   "downloads": 1214925,
+   "name": "@notionhq/notion-mcp-server",
+   "why": "already examined on 30 Nov"
+  },
+  {
+   "downloads": 1042115,
+   "name": "hostinger-api-mcp",
+   "why": "same package as @hostinger/mcp"
+  },
+  {
+   "downloads": 997448,
+   "name": "@sentry/mcp-server",
+   "why": "already examined on 30 Nov"
+  },
+  {
+   "downloads": 614461,
+   "name": "firecrawl-mcp",
+   "why": "already examined on 30 Nov"
+  },
+  {
+   "downloads": 396527,
+   "name": "@azure/mcp-linux-x64",
+   "why": "platform-specific"
+  },
+  {
+   "downloads": 366264,
+   "name": "@nitrostack/cli",
+   "why": "library/client/proxy/tooling by description"
+  },
+  {
+   "downloads": 320631,
+   "name": "@azure/mcp-win32-x64",
+   "why": "platform-specific"
+  },
+  {
+   "downloads": 248279,
+   "name": "mcp-evals",
+   "why": "library/client/proxy/tooling by description"
+  },
+  {
+   "downloads": 196411,
+   "name": "@mcpjam/sdk",
+   "why": "library/client/proxy/tooling by description"
+  },
+  {
+   "downloads": 195390,
+   "name": "exa-mcp-server",
+   "why": "already examined on 30 Nov"
+  },
+  {
+   "downloads": 186688,
+   "name": "n8n-nodes-mcp-client",
+   "why": "library/client/proxy/tooling by description"
+  },
+  {
+   "downloads": 175319,
+   "name": "@hasna/todos",
+   "why": "library/client/proxy/tooling by description"
+  },
+  {
+   "downloads": 158254,
+   "name": "@azure/mcp-darwin-arm64",
+   "why": "platform-specific"
+  },
+  {
+   "downloads": 134403,
+   "name": "@smthrs/mcp",
+   "why": "library/client/proxy/tooling by description"
+  },
+  {
+   "downloads": 130143,
+   "name": "mcp-echo-server",
+   "why": "library/client/proxy/tooling by description"
+  },
+  {
+   "downloads": 120716,
+   "name": "mcp-server-kubernetes",
+   "why": "already examined on 30 Nov"
+  }
+ ]
+}

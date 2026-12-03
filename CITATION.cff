@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "Guardian Agent: Verifying Tool Updates and Alerts for Security Agents in Small and Medium Enterprises"
+type: software
+authors:
+  - family-names: "Flores López"
+    given-names: "Kevin Sebastian"
+    affiliation: "Universidad del Istmo, Guatemala"
+version: "v5"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24771440"
+url: "https://github.com/ksflores-cmyk/guardian-agent"
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  title: "Guardian Agent: Verifying Tool Updates and Alerts for Security Agents in Small and Medium Enterprises"
+  authors:
+    - family-names: "Flores López"
+      given-names: "Kevin Sebastian"
+  year: 2026
+  doi: "10.5281/zenodo.24771440"
+  institution:
+    name: "Universidad del Istmo"

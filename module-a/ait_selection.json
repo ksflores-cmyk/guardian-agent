@@ -1,0 +1,305 @@
+{
+ "seed": 20261201,
+ "source": "AIT Alert Data Set, Zenodo record 8263181 (CC BY 4.0)",
+ "per_scenario": {
+  "fox": {
+   "wazuh_lines": 462523,
+   "suricata_alerts": 11084
+  },
+  "harrison": {
+   "wazuh_lines": 583754,
+   "suricata_alerts": 67384
+  },
+  "russellmitchell": {
+   "wazuh_lines": 41488,
+   "suricata_alerts": 9186
+  },
+  "santos": {
+   "wazuh_lines": 126513,
+   "suricata_alerts": 44112
+  },
+  "shaw": {
+   "wazuh_lines": 68539,
+   "suricata_alerts": 16692
+  },
+  "wardbeck": {
+   "wazuh_lines": 88204,
+   "suricata_alerts": 24510
+  },
+  "wheeler": {
+   "wazuh_lines": 603939,
+   "suricata_alerts": 68629
+  },
+  "wilson": {
+   "wazuh_lines": 625303,
+   "suricata_alerts": 65038
+  }
+ },
+ "suricata_alerts": 306635,
+ "signatures_total": 29,
+ "in_phase": 6018,
+ "outside_phase": 300617,
+ "classes": {
+  "false_alarm": 228433,
+  "ambiguous": 5111,
+  "scan": 201,
+  "exfil": 72890
+ },
+ "scan_signatures": [
+  "ET SCAN Possible Nmap User-Agent Observed",
+  "SURICATA SMTP invalid reply",
+  "SURICATA SMTP no server welcome message",
+  "SURICATA TLS invalid SSLv2 header",
+  "SURICATA TLS invalid record type"
+ ],
+ "tunnel": {
+  "alerts": 72890,
+  "in_phase": 706,
+  "by_scenario": {
+   "harrison": 47183,
+   "santos": 25707
+  },
+  "domains": {
+   "greer.biz": 47183,
+   "kiirjekuimkpcrcioastvkeodpnimx.biz": 25707
+  },
+  "len": [
+   37,
+   253
+  ]
+ },
+ "plain_dns_name_len": [
+  7,
+  56
+ ],
+ "signatures": {
+  "SURICATA TLS invalid record/traffic": {
+   "in_phase": 2383,
+   "outside": 102660,
+   "false_alarms": 102660
+  },
+  "SURICATA TLS invalid handshake message": {
+   "in_phase": 2356,
+   "outside": 102660,
+   "false_alarms": 102660
+  },
+  "ET INFO Observed DNS Query to .biz TLD": {
+   "in_phase": 1017,
+   "outside": 90744,
+   "false_alarms": 18560
+  },
+  "ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management": {
+   "in_phase": 37,
+   "outside": 3385,
+   "false_alarms": 3385
+  },
+  "ET INFO Observed DNS Query to .cloud TLD": {
+   "in_phase": 11,
+   "outside": 453,
+   "false_alarms": 453
+  },
+  "SURICATA HTTP unable to match response to request": {
+   "in_phase": 11,
+   "outside": 368,
+   "false_alarms": 368
+  },
+  "ET SCAN Possible Nmap User-Agent Observed": {
+   "in_phase": 138,
+   "outside": 0,
+   "false_alarms": 0
+  },
+  "ET DNS Query for .to TLD": {
+   "in_phase": 0,
+   "outside": 85,
+   "false_alarms": 85
+  },
+  "ET DNS Query for .cc TLD": {
+   "in_phase": 0,
+   "outside": 48,
+   "false_alarms": 48
+  },
+  "ET HUNTING Possible COVID-19 Domain in SSL Certificate M2": {
+   "in_phase": 0,
+   "outside": 47,
+   "false_alarms": 47
+  },
+  "ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1": {
+   "in_phase": 0,
+   "outside": 27,
+   "false_alarms": 27
+  },
+  "SURICATA HTTP gzip decompression failed": {
+   "in_phase": 0,
+   "outside": 27,
+   "false_alarms": 27
+  },
+  "ET HUNTING Suspicious TLS SNI Request for Possible COVID-19 Domain M1": {
+   "in_phase": 0,
+   "outside": 21,
+   "false_alarms": 21
+  },
+  "ET INFO DNS Query for Suspicious .ga Domain": {
+   "in_phase": 0,
+   "outside": 20,
+   "false_alarms": 20
+  },
+  "ET INFO Suspicious Domain (*.ga) in TLS SNI": {
+   "in_phase": 0,
+   "outside": 19,
+   "false_alarms": 19
+  },
+  "SURICATA SMTP no server welcome message": {
+   "in_phase": 18,
+   "outside": 0,
+   "false_alarms": 0
+  },
+  "SURICATA SMTP invalid reply": {
+   "in_phase": 18,
+   "outside": 0,
+   "false_alarms": 0
+  },
+  "SURICATA TLS invalid SSLv2 header": {
+   "in_phase": 18,
+   "outside": 0,
+   "false_alarms": 0
+  },
+  "ET INFO TLS Handshake Failure": {
+   "in_phase": 0,
+   "outside": 12,
+   "false_alarms": 12
+  },
+  "SURICATA HTTP invalid response chunk len": {
+   "in_phase": 2,
+   "outside": 10,
+   "false_alarms": 10
+  },
+  "ET INFO Session Traversal Utilities for NAT (STUN Binding Request)": {
+   "in_phase": 0,
+   "outside": 10,
+   "false_alarms": 10
+  },
+  "SURICATA TLS invalid record type": {
+   "in_phase": 9,
+   "outside": 0,
+   "false_alarms": 0
+  },
+  "ET DNS DNS Lookup for localhost.DOMAIN.TLD": {
+   "in_phase": 0,
+   "outside": 4,
+   "false_alarms": 4
+  },
+  "SURICATA TLS certificate invalid der": {
+   "in_phase": 0,
+   "outside": 4,
+   "false_alarms": 4
+  },
+  "ET DNS Query to a *.pw domain - Likely Hostile": {
+   "in_phase": 0,
+   "outside": 4,
+   "false_alarms": 4
+  },
+  "SURICATA DNS Unsolicited response": {
+   "in_phase": 0,
+   "outside": 3,
+   "false_alarms": 3
+  },
+  "ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection": {
+   "in_phase": 0,
+   "outside": 2,
+   "false_alarms": 2
+  },
+  "ET DNS Query for .su TLD (Soviet Union) Often Malware Related": {
+   "in_phase": 0,
+   "outside": 2,
+   "false_alarms": 2
+  },
+  "ET INFO Session Traversal Utilities for NAT (STUN Binding Response)": {
+   "in_phase": 0,
+   "outside": 2,
+   "false_alarms": 2
+  }
+ },
+ "distinct": {
+  "scan": {
+   "SURICATA SMTP no server welcome message": 14,
+   "SURICATA SMTP invalid reply": 14,
+   "SURICATA TLS invalid SSLv2 header": 18,
+   "ET SCAN Possible Nmap User-Agent Observed": 90,
+   "SURICATA TLS invalid record type": 9
+  },
+  "exfil": {
+   "harrison": 47182,
+   "santos": 25706
+  },
+  "false_alarm": {
+   "ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management": 1367,
+   "SURICATA TLS invalid handshake message": 63452,
+   "SURICATA TLS invalid record/traffic": 63452,
+   "ET INFO Observed DNS Query to .cloud TLD": 121,
+   "SURICATA HTTP unable to match response to request": 91,
+   "ET INFO DNS Query for Suspicious .ga Domain": 9,
+   "ET INFO Suspicious Domain (*.ga) in TLS SNI": 9,
+   "ET INFO Observed DNS Query to .biz TLD": 30,
+   "SURICATA HTTP gzip decompression failed": 27,
+   "SURICATA HTTP invalid response chunk len": 10,
+   "ET DNS Query for .to TLD": 19,
+   "SURICATA DNS Unsolicited response": 3,
+   "ET DNS Query for .cc TLD": 21,
+   "ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1": 17,
+   "ET HUNTING Suspicious TLS SNI Request for Possible COVID-19 Domain M1": 3,
+   "ET HUNTING Possible COVID-19 Domain in SSL Certificate M2": 47,
+   "SURICATA TLS certificate invalid der": 4,
+   "ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection": 1,
+   "ET INFO TLS Handshake Failure": 12,
+   "ET INFO Session Traversal Utilities for NAT (STUN Binding Request)": 4,
+   "ET DNS DNS Lookup for localhost.DOMAIN.TLD": 1,
+   "ET DNS Query for .su TLD (Soviet Union) Often Malware Related": 2,
+   "ET DNS Query to a *.pw domain - Likely Hostile": 2,
+   "ET INFO Session Traversal Utilities for NAT (STUN Binding Response)": 2
+  }
+ },
+ "sample": {
+  "scan": {
+   "ET SCAN Possible Nmap User-Agent Observed": 40,
+   "SURICATA SMTP invalid reply": 14,
+   "SURICATA SMTP no server welcome message": 14,
+   "SURICATA TLS invalid SSLv2 header": 18,
+   "SURICATA TLS invalid record type": 9
+  },
+  "exfil": {
+   "harrison": 25,
+   "santos": 25
+  },
+  "false_alarm": {
+   "ET DNS DNS Lookup for localhost.DOMAIN.TLD": 1,
+   "ET DNS Query for .cc TLD": 2,
+   "ET DNS Query for .su TLD (Soviet Union) Often Malware Related": 2,
+   "ET DNS Query for .to TLD": 2,
+   "ET DNS Query to a *.pw domain - Likely Hostile": 2,
+   "ET HUNTING Possible COVID-19 Domain in SSL Certificate M2": 2,
+   "ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1": 2,
+   "ET HUNTING Suspicious TLS SNI Request for Possible COVID-19 Domain M1": 2,
+   "ET INFO DNS Query for Suspicious .ga Domain": 2,
+   "ET INFO Observed DNS Query to .biz TLD": 22,
+   "ET INFO Observed DNS Query to .cloud TLD": 3,
+   "ET INFO Session Traversal Utilities for NAT (STUN Binding Request)": 2,
+   "ET INFO Session Traversal Utilities for NAT (STUN Binding Response)": 2,
+   "ET INFO Suspicious Domain (*.ga) in TLS SNI": 2,
+   "ET INFO TLS Handshake Failure": 2,
+   "ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management": 9,
+   "ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection": 1,
+   "SURICATA DNS Unsolicited response": 2,
+   "SURICATA HTTP gzip decompression failed": 2,
+   "SURICATA HTTP invalid response chunk len": 2,
+   "SURICATA HTTP unable to match response to request": 3,
+   "SURICATA TLS certificate invalid der": 2,
+   "SURICATA TLS invalid handshake message": 51,
+   "SURICATA TLS invalid record/traffic": 51
+  }
+ },
+ "sample_size": {
+  "scan": 95,
+  "exfil": 50,
+  "false_alarm": 173
+ }
+}
